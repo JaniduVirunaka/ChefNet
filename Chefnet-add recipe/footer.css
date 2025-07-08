@@ -1,0 +1,55 @@
+/* Footer CSS Start */
+/* Footer Styling */
+.footer {
+    background-color: antiquewhite;
+    padding: 20px;
+    border-top: 1px solid antiquewhite;
+    position: relative;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+/* Left section with social media links */
+.footer-left {
+    flex: 1; 
+}
+
+/* Center section with additional links */
+.footer-center {
+    flex: 2; 
+    text-align: center;
+}
+/* Right section with logo and text */
+.footer-right {
+    flex: 1; 
+    text-align: right;
+}
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: -10px;
+    font-size: 14px;
+    font-weight: bold;
+    position: relative;
+    
+}
+.hr-color
+{
+    border:none;
+    background-color:black;
+    height: 2px;
+}
+
+/* Footer CSS End */

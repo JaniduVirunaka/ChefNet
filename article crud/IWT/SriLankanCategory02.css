@@ -1,0 +1,242 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Navigation bar styles */
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px 20px; 
+    background-color: antiquewhite;
+    border-bottom: 1px solid black;
+    align-items: center; 
+    position: fixed;
+    top: 0;
+    left: 0%;
+    width: 100%;
+    
+}
+
+/* Site logo */
+.logo {
+    flex-shrink: 0;
+}
+
+.logo img {
+    height: 150px;
+    width:150px;
+    position: relative;
+    top: -40px;
+    margin-bottom: -90px;
+}
+
+/* Container for navigation links and search bar */
+.nav-container {
+    display: flex;
+    
+
+}
+
+/* Navigation links */
+.nav-links {
+    list-style-type: none; 
+    display: flex;
+    margin: 0;
+    padding: 0;
+    
+}
+.nav-links li {
+    margin-right: 20px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold; 
+}
+a.active,a:hover{
+    background-color:rgba(128, 128, 128, 0);
+    transition: 0.5s;
+    padding:5px;
+}
+
+/* Search bar styles */
+.search {
+    margin-left: 20px; 
+}
+
+.search input {
+    padding: 5px 10px; 
+    border: 1px solid black;
+    border-radius: 4px; 
+}
+
+/*login and sign-up buttons*/
+.auth-buttons {
+    display: flex;
+    
+}
+
+.auth-buttons .login-btn, 
+.auth-buttons .signup-btn {
+    padding: 5px 15px; 
+    border: none; 
+    border-radius: 4px; 
+    font-weight: bold; 
+    cursor: pointer;
+}
+
+.auth-buttons .login-btn {
+    background-color: #ddd;
+}
+
+.auth-buttons .signup-btn {
+    background-color: black;
+    color: white; 
+}
+.footer {
+    background-color: antiquewhite;
+    padding: 20px;
+    border-top: 1px solid antiquewhite;
+    position:fixed;
+    right:0;
+    left:0;
+    bottom:0;
+
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+/* Left section with social media links */
+.footer-left {
+    flex: 1; 
+}
+
+/* Center section with additional links */
+.footer-center {
+    flex: 2; 
+    text-align: center;
+}
+/* Right section with logo and text */
+.footer-right {
+    flex: 1; 
+    text-align: right;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: -10px;
+    font-size: 14px;
+    font-weight: bold;
+    position:fixed;
+    
+}
+.hr-color
+{
+    border:none;
+    background-color:black;
+    height: 2px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+
+}
+/*search bar style*/
+body{
+    
+    background: rgb(235, 213, 154);
+    
+}
+
+.box{
+    position: absolute;
+    top: 13%;
+    left: 30%;
+    transform: (-50%,-50%);
+    background: white;
+    height: 40px;
+    border-radius: 40px;
+    padding: 10px;
+}
+
+.search-btn{
+    color: black;
+    float: right;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.6s;
+
+}
+.search-txt{
+    border: none;
+    background: none;
+    outline:none;
+    float: left;
+    padding: 0;
+    color:black;
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+
+
+/* photos */
+.cover{
+    width: 90px;
+    height: 400px;
+    /*background: #000;*/
+    margin-top: 50px;
+    align-items:center;
+    display:flex;
+
+}
+
+.box1{
+    margin: 42px;
+    width:500px;
+    height:300px;
+    box-shadow: -1px 0 10px #000000;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+img{
+    width: 300px;
+    height: 250px;
+    
+}
+/*logo*/
+.logic{
+
+    width: 70px;
+    height: 70px;
+
+
+}

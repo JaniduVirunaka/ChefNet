@@ -1,0 +1,93 @@
+/* viewnews.css */
+
+/* Styles for the body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Styles for the container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+.articles-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.article {
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+    width: calc(33.33% - 20px); /* One-third width with 20px gap */
+    margin-bottom: 20px;
+}
+
+.article:hover {
+    transform: translateY(-5px);
+}
+
+.article img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-bottom: 1px solid #ddd;
+}
+
+.article-details {
+    padding: 20px;
+}
+
+.article-details h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.article-details p {
+    margin: 0;
+    margin-bottom: 10px;
+}
+
+.delete-button,
+.edit-button {
+    display: inline-block;
+    padding: 8px 16px;
+    border: none;
+    background-color: #4caf50;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 3px;
+    transition: background-color 0.3s ease;
+}
+
+.delete-button:hover,
+.edit-button:hover {
+    background-color: #45a049;
+}
+
+.add-article-button {
+    float: right;
+    margin-top: -40px;
+    margin-right: 10px;
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-article-button:hover {
+    background-color: #45a049;
+}

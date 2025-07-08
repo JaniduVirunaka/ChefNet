@@ -1,0 +1,106 @@
+/* Apply default styles to the body */
+body {
+    background-size: contain;
+    background-image: url("images/profileimage.jpg");
+    font-family: Arial, sans-serif;
+    margin: 0; 
+    padding: 0; 
+    background-color: #f3f3f3; 
+}
+
+/* Styles for the main container */
+.container {
+    max-width: 600px;
+    margin: 20px auto; 
+    padding: 20px; 
+    background-color: #fff; 
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+
+/* Styles for the profile section */
+.profile {
+    margin-bottom: 40px; 
+}
+
+/* Styles for the profile header */
+.profile-header {
+    text-align: center; 
+}
+
+/* Styles for the profile image */
+.profile-header img {
+    width: 150px; 
+    height: 150px; 
+    border-radius: 50%; 
+    margin-bottom: 20px; 
+}
+
+/* Styles for the heading */
+h1 {
+    color: #333; 
+}
+
+/* Styles for the profile information section */
+.profile-info {
+    margin-bottom: 20px; 
+}
+
+/* Styles for each information item */
+.info-item {
+    margin-bottom: 15px; 
+}
+
+/* Styles for labels */
+label {
+    display: inline-block; 
+    width: 120px; 
+    font-weight: bold; 
+    color: #555; 
+}
+
+/* Styles for spans */
+span {
+    margin-right: 10px;
+} 
+
+/* Styles for buttons */
+button {
+    background-color: #4CAF50; 
+    color: white; 
+    border: none; 
+    border-radius: 5px; 
+    padding: 5px 10px;
+    cursor: pointer; 
+    margin-left: 10px; 
+}
+
+/* Hover styles for buttons */
+button:hover {
+    background-color: #45a049; 
+}
+
+/* Styles for password input and submit button */
+input[type="password"],
+input[type="submit"] {
+    width: calc(100% - 22px); 
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border: 1px solid #ccc;
+    border-radius: 5px; 
+}
+
+/* Styles for submit button */
+input[type="submit"] {
+    background-color: #4CAF50; 
+    color: white; 
+    padding: 10px 20px;
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+}
+
+/* Hover styles for submit button */
+input[type="submit"]:hover {
+    background-color: #45a049; 
+}

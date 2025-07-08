@@ -1,0 +1,207 @@
+/* Header CSS Open */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation bar styles */
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    padding: 10px 20px; 
+    background-color: antiquewhite;
+    border-bottom: 1px solid black;
+}
+
+/* Site logo */
+.logo {
+    flex-shrink: 0;
+}
+
+.logo img {
+    height: 150px;
+    width:150px;
+    position: relative;
+    top: -40px;
+    margin-bottom: -90px;
+}
+
+/* Container for navigation links and search bar */
+.nav-container {
+    display: flex;
+    align-items: center; 
+}
+
+/* Navigation links */
+.nav-links {
+    list-style-type: none; 
+    display: flex;
+    margin: 0;
+    padding: 0;
+    
+}
+.nav-links li {
+    margin-right: 20px;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold; 
+}
+a.active,a:hover{
+    background-color:rgba(128, 128, 128, 0);
+    transition: 0.5s;
+    padding:5px;
+}
+
+/* Search bar styles */
+.search {
+    margin-left: 20px; 
+}
+
+.search input {
+    padding: 5px 10px; 
+    border: 1px solid black;
+    border-radius: 4px; 
+}
+
+/*login and sign-up buttons*/
+.auth-buttons {
+    display: flex;
+}
+
+.auth-buttons .login-btn, 
+.auth-buttons .signup-btn {
+    padding: 5px 15px; 
+    border: none; 
+    border-radius: 4px; 
+    font-weight: bold; 
+    cursor: pointer;
+}
+
+.auth-buttons .login-btn {
+    background-color: #ddd;
+}
+
+.auth-buttons .signup-btn {
+    background-color: black;
+    color: white; 
+}
+/* Header CSS End */
+
+body {
+    background-color: rgb(244, 244, 233);
+    font-family: Calibri, sans-serif;
+    margin: 0;
+    padding: 10;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    margin-left: 150px;
+}
+
+h3 {
+    margin-left: 50px;
+}
+
+p {
+    text-align: justify;
+    margin-left: 50px;
+}
+
+
+.about {
+    background-color: rgb(230, 228, 217);
+}
+
+.description {
+    text-align: justify;
+    font-family: Calibri;
+    margin-left: 100px;
+    padding: 20px;
+}
+
+.team-member {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-left:25px;
+}
+
+.team-member img {
+    margin-left: 100px;
+    width: 150px;
+    height: 150px;
+    border: 1px solid #000;
+    display: block;
+    /* Ensures alignment properties work */
+    border-radius: 70%;
+
+}
+/* Footer CSS Start */
+/* Footer Styling */
+.footer {
+    background-color: antiquewhite;
+    padding: 20px;
+    border-top: 1px solid antiquewhite;
+    position: relative;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+/* Left section with social media links */
+.footer-left {
+    flex: 1; 
+}
+
+/* Center section with additional links */
+.footer-center {
+    flex: 2; 
+    text-align: center;
+}
+/* Right section with logo and text */
+.footer-right {
+    flex: 1; 
+    text-align: right;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: -10px;
+    font-size: 14px;
+    font-weight: bold;
+    position: relative;
+    
+}
+.hr-color
+{
+    border:none;
+    background-color:black;
+    height: 2px;
+}
+
+/* Footer CSS End */
+
+
